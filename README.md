@@ -1,7 +1,7 @@
 # Playlist duration calculator
 
-[![tests](https://github.com/afnanamirruddin/python-playlist-duration-calculator/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-playlist-duration-calculator/actions/workflows/tests.yml)
-[![Open playlist_duration_calculator.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-playlist-duration-calculator/blob/main/playlist_duration_calculator.ipynb)
+[![tests](https://github.com/byafnan/python-playlist-duration-calculator/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-playlist-duration-calculator/actions/workflows/tests.yml)
+[![Open playlist_duration_calculator.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-playlist-duration-calculator/blob/main/playlist_duration_calculator.ipynb)
 
 A nested-loop program for a music streaming service. It reads three playlists of three songs, classifies each song as Short, Normal or Long, warns about long songs, and prints a summary per playlist. It is written with loops and selection only, without lists, tuples or functions.
 
